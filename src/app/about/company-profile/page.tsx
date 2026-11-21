@@ -140,13 +140,13 @@ export default function CompanyProfile() {
               </p>
               <figure className="mt-auto overflow-hidden rounded-2xl shadow-sm bg-white border border-slate-200/60">
                 <img 
-                  src="/images/thermal-mass-flow-meter-series-testing-manas.jpg" 
-                  alt="Thermal mass flow meter manufacturer in India - Scirocco 1000 meters in IP67 enclosures under rigorous flow test" 
-                  title="In-line Series Testing of Scirocco 1000 Thermal Mass Flow Meters - Manas Microsystems"
+                  src="/images/industrial-factory-pipeline-thermal-mass-flow-meter.jpg" 
+                  alt="Industrial flow meter company in India - Rugged IP67 thermal mass flow meter installed on factory process piping" 
+                  title="Industrial Factory Pipeline Installation - Rugged IP67 Thermal Mass Flow Meter - Manas Microsystems"
                   className="w-full h-[280px] object-cover" 
                 />
                 <figcaption className="p-3 text-xs text-slate-600 bg-white border-t border-slate-100 font-medium leading-snug">
-                  In-line series testing of Scirocco 1000 thermal mass flow meters in rugged IP67 enclosures.
+                  Rugged IP67 Scirocco 1000 thermal mass flow meter installed in an active factory process piping environment.
                 </figcaption>
               </figure>
             </div>
@@ -166,13 +166,13 @@ export default function CompanyProfile() {
               </div>
               <figure className="rounded-3xl overflow-hidden flex-1 relative min-h-[300px] flex flex-col justify-end group shadow-sm">
                 <img 
-                  src="/images/nabl-flow-calibration-facility-chambers.jpg" 
-                  alt="Gas flow meter manufacturer in India - High-capacity calibration chambers supporting line sizes up to DN200" 
-                  title="Dual Calibration Pressure Vessels and Flow Rig - Manas Microsystems Calibration Facility"
+                  src="/images/thermal-mass-flow-meter-process-plant-manifold.jpg" 
+                  alt="Gas flow meter manufacturer in India - Thermal mass flow meter flanged inline in complex process plant piping manifold" 
+                  title="Process Plant Manifold Installation - Thermal Mass Flow Meter by Manas Microsystems"
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" 
                 />
                 <figcaption className="relative z-10 p-3 bg-gradient-to-t from-slate-900/85 via-slate-900/50 to-transparent text-white text-xs font-medium leading-snug">
-                  Dual calibration test chambers supporting wide pipeline sizes from DN15 to DN200.
+                  Process plant piping manifold demonstrating versatile inline flanged installation across diverse line sizes.
                 </figcaption>
               </figure>
             </div>
@@ -181,13 +181,13 @@ export default function CompanyProfile() {
             <div className="flex flex-col gap-6 h-full">
               <figure className="rounded-3xl overflow-hidden flex-1 relative min-h-[300px] flex flex-col justify-end group shadow-sm">
                 <img 
-                  src="/images/gas-flow-meter-calibration-test-bench.jpg" 
-                  alt="NABL calibration flow meter company - High-precision test bench achieving less than 0.5% accuracy" 
-                  title="NABL Accredited Gas Flow Meter Calibration Test Bench - Absolute Precision Measurement"
+                  src="/images/sanitary-filtration-process-flow-meter-installation.jpg" 
+                  alt="NABL calibration flow meter company - High precision thermal mass flow meter in industrial filtration and processing line" 
+                  title="Precision Flow Measurement in Industrial Processing - Manas Microsystems"
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" 
                 />
                 <figcaption className="relative z-10 p-3 bg-gradient-to-t from-slate-900/85 via-slate-900/50 to-transparent text-white text-xs font-medium leading-snug">
-                  NABL-accredited ISO 17025 test bench delivering &lt;0.5% absolute accuracy.
+                  High-precision flow measurement ensuring &lt;0.5% accuracy in demanding industrial processing environments.
                 </figcaption>
               </figure>
               <div className="bg-[#f4f7f5] rounded-3xl p-8 lg:p-10 flex flex-col justify-between flex-1">
