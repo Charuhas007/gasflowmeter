@@ -12,9 +12,9 @@
     "@types/nodemailer": "^8.0.2",
     "canvas": "^3.2.3",
     "lucide-react": "^1.16.0",
-    "mysql2": "^3.24.5",
-    "next": "16.2.11",
-    "nodemailer": "^10.0.13",
+    "mysql2": "^3.26.5",
+    "next": "16.5.2",
+    "nodemailer": "^10.6.7",
     "pdfjs-dist": "^6.2.108",
     "react": "19.2.4",
     "react-dom": "19.2.4"
