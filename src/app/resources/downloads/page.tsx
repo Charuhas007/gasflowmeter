@@ -60,6 +60,14 @@ const documents = [
   }
 ];
 
+// These brochure PDFs are not in public/downloads/brochures yet. Their cards stay
+// hidden until the files are added: add the file, then remove its name here.
+const AWAITING_FILE = [
+  "Insertion Type Thermal Mass flow Meter.pdf",
+  "industrial-oxygen-flow-meter.pdf",
+  "Compressor-Air-Flow-Meter.pdf",
+];
+
 export default function DownloadsPage() {
   const [selectedImage, setSelectedImage] = React.useState<string | null>(null);
 
@@ -79,7 +87,7 @@ export default function DownloadsPage() {
 
         {/* Certificates Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 gap-y-12">
-          {documents.map((doc, index) => (
+          {documents.filter((d) => !AWAITING_FILE.includes(d.file)).map((doc, index) => (
             <div key={index} className="bg-white rounded-[32px] p-6 pt-8 relative flex flex-col h-[420px] shadow-lg border border-slate-100 transition-all hover:shadow-2xl hover:-translate-y-2 duration-300">
               
               {/* Cutout Button for Download */}

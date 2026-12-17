@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: "Steam Gas Flow Meter | Manas Micro System",
-  description: "Thermal mass flow meters for steam and gas applications — Manas Micro System, Mumbai.",
+  title: "Steam Gas Flow Meter | Manas Microsystems",
+  description: "Thermal mass flow meters for steam and gas applications — Manas Microsystems, Pune.",
   robots: { index: false }, // Temporary — update when full page is ready
 };
 

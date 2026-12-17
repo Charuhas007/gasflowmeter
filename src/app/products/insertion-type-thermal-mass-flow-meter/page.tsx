@@ -165,7 +165,10 @@ const faqs = [
   },
 ];
 
+import { withProductSeo } from '@/content/seo';
+
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/insertion-type-thermal-mass-flow-meter" },
   title: 'Insertion Type Thermal Mass Flow Meter | Scirocco 2000',
   description:
     'Manas Scirocco 2000 insertion type thermal mass flow meter measures industrial gas and compressed air flow directly, with totalizer, RS485, pulse/mA outputs, and low maintenance.',
@@ -204,7 +207,7 @@ export default function InsertionThermalMassFlowMeterPage() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] text-slate-900 selection:bg-cyan-100 font-sans overflow-x-hidden">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(withProductSeo(jsonLd, '/products/insertion-type-thermal-mass-flow-meter', 'Insertion Type Thermal Mass Flow Meter', '/products/insertion-thermal-mass-flow-meter.webp')) }} />
 
       <section
         className="relative flex items-center overflow-hidden border-b border-slate-200"

@@ -127,7 +127,10 @@ const faqs = [
   },
 ];
 
+import { withProductSeo } from '@/content/seo';
+
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/steam-flow-meter" },
   title: 'Steam Flow Meter Manufacturer in India | SFMc-150 System',
   description:
     'Manufacturer, supplier and exporter of SFMc-150 steam flow meters from Pune, India. Orifice-based DP system for saturated and superheated steam with density compensation.',
@@ -172,7 +175,7 @@ export default function SteamFlowMeterPage() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] text-slate-900 selection:bg-cyan-100 font-sans overflow-x-hidden">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(withProductSeo(jsonLd, '/products/steam-flow-meter', 'Steam Flow Meter', '/products/compact-steam-flow-meter1.jpg')) }} />
 
       <section
         className="relative flex items-center overflow-hidden border-b border-slate-200"

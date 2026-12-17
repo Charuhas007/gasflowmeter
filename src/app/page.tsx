@@ -1,28 +1,23 @@
-import Script from "next/script";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ORGANIZATION, SITE } from "@/content/seo";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
-  const jsonLdProduct = {
-    "@context": "https://schema.org/",
-    "@type": "Product",
-    "name": "Thermal Mass Flow Meter",
-    "brand": {
-      "@type": "Brand",
-      "name": "Manas Microsystems"
-    },
-    "description": "High-precision gas mass flow meter with 100:1 turndown and NIST traceability. Ideal for biogas, compressed air, and flare gas monitoring.",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "lastReviewed": new Date().toISOString().split('T')[0]
-    }
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      ORGANIZATION,
+      { "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: "Manas Microsystems", publisher: { "@id": ORGANIZATION["@id"] } },
+    ],
   };
 
   return (
     <main>
-      <Script
-        id="schema-product"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdProduct) }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       {/* Hero Section (Matching Reference Design) */}
       <section className="hero container" id="overview" style={{ padding: '4rem 0', position: 'relative', overflow: 'hidden' }}>
@@ -39,7 +34,7 @@ export default function Home() {
               Engineered for Accuracy. Built for Reliability.
             </h2>
             <p className="animate-fade-in delay-2" style={{ maxWidth: '600px', margin: '1rem 0 2rem', fontSize: '1.05rem', color: 'var(--text-secondary)' }}>
-              Advanced Thermal Mass Flow Meters for accurate gas flow measurement in industrial applications.
+              A thermal mass flow meter measures gas mass flow directly, with no separate pressure or temperature correction. Manas Microsystems builds inline and insertion models in Pune for compressed air, nitrogen, natural gas and biogas.
             </p>
             
             {/* 4 Small Icons under text */}
@@ -117,16 +112,16 @@ export default function Home() {
                 <img src="/products/thermal-dispersion-mass-flowmeter.jpg" alt="Scirocco 1000" />
               </div>
               <h3 style={{ color: '#0F172A', fontWeight: 800 }}>Scirocco 1000</h3>
-              <p style={{ color: '#475569', fontSize: '0.95rem' }}>Compact insertion type thermal mass flow meter for precise industrial gas measurement.</p>
-              <a href="#" className="link-arrow" style={{ color: '#1e3a8a', marginTop: 'auto' }}>Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <p style={{ color: '#475569', fontSize: '0.95rem' }}>Thermal mass flow meter for precise industrial gas measurement, in inline and insertion versions.</p>
+              <a href="/products/thermal-mass-flow-meter" className="link-arrow" style={{ color: '#1e3a8a', marginTop: 'auto' }}>Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
             <div className="product-card">
               <div className="product-card-img-container">
                 <img src="/products/gasflowmeters.jpg" alt="Industrial Flow Meter" />
               </div>
               <h3 style={{ color: '#0F172A', fontWeight: 800 }}>Industrial Gas Flow Meter</h3>
-              <p style={{ color: '#475569', fontSize: '0.95rem' }}>Robust in-line thermal mass flow meter optimized for severe industrial gas applications.</p>
-              <a href="#" className="link-arrow" style={{ color: '#1e3a8a', marginTop: 'auto' }}>Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <p style={{ color: '#475569', fontSize: '0.95rem' }}>Density-compensated flow meter for biogas, LPG, natural gas, CNG and compressed air.</p>
+              <a href="/products/gas-flow-meter" className="link-arrow" style={{ color: '#1e3a8a', marginTop: 'auto' }}>Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
             <div className="product-card">
               <div className="product-card-img-container">
@@ -134,7 +129,7 @@ export default function Home() {
               </div>
               <h3 style={{ color: '#0F172A', fontWeight: 800 }}>Compact Steam Flow Meter</h3>
               <p style={{ color: '#475569', fontSize: '0.95rem' }}>Remote mounted electronics unit designed for hazardous and extreme high-temp areas.</p>
-              <a href="#" className="link-arrow" style={{ color: '#1e3a8a', marginTop: 'auto' }}>Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a href="/products/steam-flow-meter" className="link-arrow" style={{ color: '#1e3a8a', marginTop: 'auto' }}>Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
             <div className="product-card">
               <div className="product-card-img-container">
@@ -237,7 +232,7 @@ export default function Home() {
           {/* Item 1 */}
           <div className="new-industry-card">
             <div className="new-industry-img">
-              <img src="/industries/ind_automation_1779470091440.png" alt="Industrial Automation" />
+              <img src="/industries/industrial-automation-flow-measurement.webp" alt="Industrial Automation" />
             </div>
             <div className="new-industry-content">
               <div className="new-industry-icon">
@@ -249,7 +244,7 @@ export default function Home() {
           {/* Item 2 */}
           <div className="new-industry-card">
             <div className="new-industry-img">
-              <img src="/industries/ind_oil_gas_1779470109757.png" alt="Oil & Gas Refineries" />
+              <img src="/industries/oil-and-gas-refinery-flow-measurement.webp" alt="Oil & Gas Refineries" />
             </div>
             <div className="new-industry-content">
               <div className="new-industry-icon">
@@ -261,7 +256,7 @@ export default function Home() {
           {/* Item 3 */}
           <div className="new-industry-card">
             <div className="new-industry-img">
-              <img src="/industries/ind_chemical_1779470126973.png" alt="Chemical Processing" />
+              <img src="/industries/chemical-processing-flow-measurement.webp" alt="Chemical Processing" />
             </div>
             <div className="new-industry-content">
               <div className="new-industry-icon">
@@ -273,7 +268,7 @@ export default function Home() {
           {/* Item 4 */}
           <div className="new-industry-card">
             <div className="new-industry-img">
-              <img src="/industries/ind_pharma_1779470144938.png" alt="Pharmaceuticals" />
+              <img src="/industries/pharmaceutical-plant-flow-measurement.webp" alt="Pharmaceuticals" />
             </div>
             <div className="new-industry-content">
               <div className="new-industry-icon">
@@ -285,7 +280,7 @@ export default function Home() {
           {/* Item 5 */}
           <div className="new-industry-card">
             <div className="new-industry-img">
-              <img src="/industries/ind_food_1779470160475.png" alt="Food & Beverage" />
+              <img src="/industries/food-and-beverage-flow-measurement.webp" alt="Food & Beverage" />
             </div>
             <div className="new-industry-content">
               <div className="new-industry-icon">
@@ -297,7 +292,7 @@ export default function Home() {
           {/* Item 6 */}
           <div className="new-industry-card">
             <div className="new-industry-img">
-              <img src="/industries/ind_energy_1779470175727.png" alt="Energy & Utilities" />
+              <img src="/industries/energy-and-utilities-flow-measurement.webp" alt="Energy & Utilities" />
             </div>
             <div className="new-industry-content">
               <div className="new-industry-icon">
@@ -315,7 +310,7 @@ export default function Home() {
       <section className="container">
         <div className="split-section">
           <div>
-            <span className="section-label">WHY CHOOSE MANAS MICRO</span>
+            <span className="section-label">WHY CHOOSE MANAS MICROSYSTEMS</span>
             <h2 style={{ fontSize: '2.5rem', marginBottom: '1.5rem', lineHeight: 1.2 }}>Made in India.<br/>Trusted Worldwide.</h2>
             <p style={{ fontSize: '1.1rem', color: 'var(--text-secondary)', marginBottom: '2rem' }}>
               Manas Microsystems combines proud &ldquo;Made in India&rdquo; engineering excellence with decades of instrumentation expertise to deliver innovative and reliable flow measurement solutions.
@@ -390,18 +385,6 @@ export default function Home() {
           
           <div className="dark-stats-item">
             <div className="dark-stats-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            </div>
-            <div className="dark-stats-content">
-              <div className="dark-stats-number">100%</div>
-              <div className="dark-stats-text">Quality<br/>Commitment</div>
-            </div>
-          </div>
-          
-          <div className="dark-stats-divider"></div>
-          
-          <div className="dark-stats-item">
-            <div className="dark-stats-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
             </div>
             <div className="dark-stats-content">
@@ -456,7 +439,7 @@ export default function Home() {
           </div>
           
           <div className="downloads-right">
-            <img src="/brochure-mockup.png" alt="Brochures Mockup" />
+            <img src="/brochure-mockup.webp" alt="Brochures Mockup" />
           </div>
         </div>
       </section>

@@ -9,9 +9,13 @@ const robotoMono = Roboto_Mono({
   subsets: ["latin"],
 });
 
+// Re-generate static pages daily so that content changes reach crawlers.
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gasflowmeter.net"),
   title: "Thermal Mass Flow Meter | Precision Gas Measurement | Manas Microsystems",
-  description: "High-precision gas mass flow meter with 100:1 turndown and NIST traceability. Ideal for biogas, compressed air, and flare gas monitoring.",
+  description: "Thermal mass flow meters for compressed air, nitrogen, natural gas and biogas, in inline and insertion models. Made in Pune by Manas Microsystems.",
   keywords: ["Thermal Mass Flow Meter", "Gas Flow Measurement", "Biogas Flow Meter", "Manas Microsystems", "Thermal Dispersion"],
   authors: [{ name: "Manas Microsystems Technical Lead" }],
   icons: {
@@ -29,11 +33,9 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: "Thermal Mass Flow Meter | Precision Gas Measurement",
-    description: "High-precision gas mass flow meter with 100:1 turndown and NIST traceability.",
     type: "website",
-    url: "https://gasflowmeter.net",
     siteName: "Manas Microsystems",
+    images: [{ url: "/images/industrial-factory-pipeline-thermal-mass-flow-meter.jpg", alt: "Thermal mass flow meter on an industrial pipeline" }],
   },
 };
 
@@ -77,6 +79,7 @@ export default function RootLayout({
                   <a href="/products/air-flow-meter" className="dropdown-link">Air Flow Meters</a>
                   <a href="/products/steam-flow-meter" className="dropdown-link">Steam Flow Meters</a>
                   <a href="/products/insertion-thermal-mass-flow-meter" className="dropdown-link">Insertion Type Thermal Mass Flow Meter</a>
+                  <a href="/products" className="dropdown-link">All Products</a>
                 </div>
               </div>
               
@@ -97,6 +100,7 @@ export default function RootLayout({
                   <a href="/applications/leak-detection" className="dropdown-link">Leak Detection</a>
                   <a href="/applications/boiler-steam-monitoring" className="dropdown-link">Boiler Steam Monitoring</a>
                   <a href="/applications/furnace-burner-control" className="dropdown-link">Furnace Burner Control</a>
+                  <a href="/applications" className="dropdown-link">All Applications</a>
                 </div>
               </div>
 
@@ -126,7 +130,7 @@ export default function RootLayout({
           <div className="container">
             <div className="footer-top">
               <div className="footer-brand">
-                <img src="/footer-logo-white.png" alt="Manas Baumer Group" style={{ height: '55px', width: 'auto', display: 'block', marginBottom: '1.5rem' }} />
+                <img src="/footer-logo-white.webp" alt="Manas Microsystems" style={{ height: '55px', width: 'auto', display: 'block', marginBottom: '1.5rem' }} />
                 <p>
                   Proudly Made in India — delivering advanced flow measurement solutions with precision, reliability and indigenous engineering excellence.
                 </p>
@@ -161,32 +165,29 @@ export default function RootLayout({
               
               <div className="footer-col">
                 <h4>Applications</h4>
-                <a href="#" className="footer-link">Gas Flow Measurement</a>
-                <a href="#" className="footer-link">Process Monitoring</a>
-                <a href="#" className="footer-link">Industrial Automation</a>
-                <a href="#" className="footer-link">Emission Monitoring</a>
-                <a href="#" className="footer-link">Energy Management</a>
-                <a href="#" className="footer-link">More Applications</a>
+                <a href="/applications/compressed-air-audit" className="footer-link">Compressed Air Audit</a>
+                <a href="/applications/leak-detection" className="footer-link">Leak Detection</a>
+                <a href="/applications/boiler-steam-monitoring" className="footer-link">Boiler Steam Monitoring</a>
+                <a href="/applications/furnace-burner-control" className="footer-link">Furnace Burner Control</a>
+                <a href="/gas-type/biogas-flow-meter" className="footer-link">Biogas Flow Meters</a>
+                <a href="/applications" className="footer-link">More Applications</a>
               </div>
               
               <div className="footer-col">
                 <h4>Industries</h4>
-                <a href="#" className="footer-link">Industrial Automation</a>
-                <a href="#" className="footer-link">Oil & Gas</a>
-                <a href="#" className="footer-link">Chemical Processing</a>
-                <a href="#" className="footer-link">Pharmaceuticals</a>
-                <a href="#" className="footer-link">Food & Beverage</a>
-                <a href="#" className="footer-link">Energy & Utilities</a>
+                <a href="/applications" className="footer-link">Industrial Automation</a>
+                <a href="/applications" className="footer-link">Oil & Gas</a>
+                <a href="/applications" className="footer-link">Chemical Processing</a>
+                <a href="/applications" className="footer-link">Pharmaceuticals</a>
+                <a href="/applications" className="footer-link">Food & Beverage</a>
+                <a href="/applications" className="footer-link">Energy & Utilities</a>
               </div>
               
               <div className="footer-col">
                 <h4>Resources</h4>
                 <a href="/resources/videos" className="footer-link">Video Library</a>
-                <a href="#" className="footer-link">Brochures</a>
-                <a href="#" className="footer-link">Datasheets</a>
-                <a href="#" className="footer-link">Case Studies</a>
-                <a href="#" className="footer-link">Technical Articles</a>
-                <a href="#" className="footer-link">FAQs</a>
+                <a href="/resources/downloads" className="footer-link">Brochures</a>
+                <a href="/resources/downloads" className="footer-link">Datasheets</a>
               </div>
               
               <div className="footer-col">
@@ -197,7 +198,7 @@ export default function RootLayout({
                 </div>
                 <div className="contact-item">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                  <span><a href="tel:+9102027127044" style={{ color: 'inherit', textDecoration: 'none' }} className="hover:text-blue-400 transition-colors">+91 (020) 27127044</a></span>
+                  <span><a href="tel:+912027127044" style={{ color: 'inherit', textDecoration: 'none' }} className="hover:text-blue-400 transition-colors">+91 (020) 27127044</a></span>
                 </div>
                 <div className="contact-item">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
@@ -211,7 +212,7 @@ export default function RootLayout({
             </div>
             
             <div className="footer-bottom">
-              <div>&copy; {new Date().getFullYear()} Manas Micro Systems Pvt. Ltd. All Rights Reserved.</div>
+              <div>&copy; {new Date().getFullYear()} Manas Microsystems Pvt. Ltd. All Rights Reserved.</div>
               <div className="footer-bottom-links">
                 <a href="#">Privacy Policy</a>
                 <span>|</span>

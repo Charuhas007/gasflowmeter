@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: "Global Presence | Manas Micro System",
-  description: "Manas Micro System exports thermal mass flow meters worldwide. Explore our global distribution network.",
+  title: "Global Presence | Manas Microsystems",
+  description: "Manas Microsystems exports thermal mass flow meters worldwide. Explore our global distribution network.",
   robots: { index: false }, // Temporary — update when page is built out
 };
 

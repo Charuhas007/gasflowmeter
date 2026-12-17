@@ -17,7 +17,10 @@ import {
 } from 'lucide-react';
 import SpecsTabs from './SpecsTabs';
 
+import { withProductSeo } from '@/content/seo';
+
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/thermal-mass-flow-meter" },
   title: "Scirocco 1000 | Thermal Mass Flow Meter | Manas",
   description: "NIST-traceable thermal mass flow meter offering a 100:1 turndown ratio. Direct gas flow measurement using constant ΔT thermal dispersion.",
   keywords: "Thermal Mass Flow Meter, Series Scirocco 1000, NIST-traceable flow meter, industrial gas measurement, thermal dispersion",
@@ -68,7 +71,7 @@ export default function SciroccoLandingPage() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] text-slate-900 selection:bg-cyan-100 font-sans overflow-x-hidden">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(withProductSeo(jsonLd, '/products/thermal-mass-flow-meter', 'Thermal Mass Flow Meter', '/products/thermal-dispersion-mass-flowmeters.webp')) }} />
 
       {/* Hero Banner Image (Kept dark for striking contrast) */}
       <section 

@@ -1,0 +1,28 @@
+# Manas Microsystems Pvt. Ltd. (gasflowmeter.net)
+
+> Flow meter manufacturer in Pune, India, established 1998, ISO 9001:2015 certified. Thermal mass, insertion type, compact gas, air and steam flow meters.
+
+## Products
+- [Scirocco 1000 thermal mass flow meter](https://gasflowmeter.net/products/thermal-mass-flow-meter): thermal dispersion gas and air mass flow meter
+- [Scirocco 2000 insertion type thermal mass flow meter](https://gasflowmeter.net/products/insertion-type-thermal-mass-flow-meter): insertion probe for DN25 to DN600
+- [Air flow meter](https://gasflowmeter.net/products/air-flow-meter): compressed air consumption monitoring
+- [Compact gas flow meter](https://gasflowmeter.net/products/gas-flow-meter): differential pressure with density compensation
+- [Steam flow meter SFMc-150](https://gasflowmeter.net/products/steam-flow-meter): saturated and superheated steam
+
+## Gas types
+- [Compressed air](https://gasflowmeter.net/gas-type/compressed-air-flow-meter): selection and installation
+- [Biogas](https://gasflowmeter.net/gas-type/biogas-flow-meter): moisture, H2S and composition
+- [Natural gas](https://gasflowmeter.net/gas-type/natural-gas-flow-meter): plant sub-metering
+- [Oxygen and nitrogen](https://gasflowmeter.net/gas-type/oxygen-flow-meter): gas setting and oxygen safety
+
+## Applications
+- [Compressed air audit](https://gasflowmeter.net/applications/compressed-air-audit): measurement method and metrics
+- [Leak detection](https://gasflowmeter.net/applications/leak-detection): no-production baseline method
+- [Boiler steam monitoring](https://gasflowmeter.net/applications/boiler-steam-monitoring): steam flow and steam-to-fuel ratio
+- [Furnace and burner control](https://gasflowmeter.net/applications/furnace-burner-control): combustion air and fuel gas
+
+## Company
+- [Company profile](https://gasflowmeter.net/about/company-profile): who we are
+- [Certificates](https://gasflowmeter.net/about/certificates): quality and regulatory certificates
+- [Downloads](https://gasflowmeter.net/resources/downloads): brochures and datasheets
+- [Contact](https://gasflowmeter.net/contact): sales enquiries

@@ -16,9 +16,12 @@ export function proxy(request: NextRequest) {
 
   // Strip www and redirect permanently
   if (host.startsWith('www.')) {
-    const nonWwwHost = host.slice(4); // remove "www."
+    // Build a clean public URL. The cloned URL carries the Node server's internal
+    // port (3000), which must not leak into the redirect.
     const url = request.nextUrl.clone();
-    url.host = nonWwwHost;
+    url.protocol = 'https:';
+    url.hostname = host.slice(4).split(':')[0]; // remove "www." and any port
+    url.port = '';
     return NextResponse.redirect(url, { status: 301 });
   }
 

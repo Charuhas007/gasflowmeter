@@ -80,7 +80,7 @@ export default function CertificatesPage() {
             Company Credentials
           </div>
           <h1 className="text-5xl md:text-6xl font-bold text-white tracking-tight leading-tight">
-            Our Quality &<br/> Regulatory Certificates
+            Our Quality &{' '}<br/>Regulatory Certificates
           </h1>
         </div>
 
@@ -121,6 +121,17 @@ export default function CertificatesPage() {
           ))}
         </div>
 
+        <section aria-label="Certificate details" className="mt-20 overflow-x-auto">
+          <h2 className="text-2xl font-bold mb-4" style={{ color: 'white' }}>Management system certificates</h2>
+          <table className="w-full text-left text-sm text-slate-200">
+            <thead><tr><th scope="col" className="px-4 py-3">Standard</th><th scope="col" className="px-4 py-3">Certificate number</th><th scope="col" className="px-4 py-3">Issued by</th><th scope="col" className="px-4 py-3">Valid until</th></tr></thead>
+            <tbody>
+            <tr className="border-t border-white/10"><td className="px-4 py-3">ISO 9001:2015 (quality management)</td><td className="px-4 py-3">BN3637/3715:0511</td><td className="px-4 py-3">BSCIC Certifications</td><td className="px-4 py-3">25 May 2029</td></tr>
+            <tr className="border-t border-white/10"><td className="px-4 py-3">ISO 14001:2015 (environmental management)</td><td className="px-4 py-3">KDACE202412011</td><td className="px-4 py-3">KVQA Certification Services</td><td className="px-4 py-3">18 December 2027</td></tr>
+            <tr className="border-t border-white/10"><td className="px-4 py-3">ISO 45001:2018 (occupational health and safety)</td><td className="px-4 py-3">KDACO202412011</td><td className="px-4 py-3">KVQA Certification Services</td><td className="px-4 py-3">18 December 2027</td></tr>
+            </tbody>
+          </table>
+        </section>
       </div>
 
       {/* Fullscreen Image Modal */}

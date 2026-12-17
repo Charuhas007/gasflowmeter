@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: "Compact Gas Flow Meter | Manas Micro System",
+  title: "Compact Gas Flow Meter | Manas Microsystems",
   description: "Compact thermal mass flow meters for gas measurement in tight installation spaces. NIST-traceable calibration.",
   robots: { index: false }, // Temporary — update when full page is ready
 };

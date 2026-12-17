@@ -155,7 +155,10 @@ const faqs = [
   },
 ];
 
+import { withProductSeo } from '@/content/seo';
+
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/air-flow-meter" },
   title: 'Air Flow Meters | Compact Compressed Air Flow Meter Manufacturer',
   description:
     'Manas manufactures, supplies and exports compact air flow meters from Pune, Maharashtra for compressed air monitoring, leak identification, consumption tracking and compressor performance testing.',
@@ -201,7 +204,7 @@ export default function AirFlowMeterPage() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] text-slate-900 selection:bg-cyan-100 font-sans overflow-x-hidden">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(withProductSeo(jsonLd, '/products/air-flow-meter', 'Air Flow Meter', '/products/air1.png')) }} />
 
       <section
         className="relative flex items-center overflow-hidden border-b border-slate-200"

@@ -97,7 +97,10 @@ const faqs = [
   },
 ];
 
+import { withProductSeo } from '@/content/seo';
+
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/gas-flow-meter" },
   title: 'Compact Gas Flow Meter | Gas Flow Meter Manufacturer | Manas',
   description:
     'Compact gas flow meters for Bio Gas, LPG, Natural Gas, CNG and compressed air with online density compensation, data logging, MODBUS RTU and rugged DP flow measurement.',
@@ -137,7 +140,7 @@ export default function CompactGasFlowMeterPage() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] text-slate-900 selection:bg-cyan-100 font-sans overflow-x-hidden">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(withProductSeo(jsonLd, '/products/gas-flow-meter', 'Compact Gas Flow Meter', '/products/gasflowmeters.jpg')) }} />
 
       <section
         className="relative flex items-center overflow-hidden border-b border-slate-200"

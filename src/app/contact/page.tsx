@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 import React, { useState } from 'react';
 
 type FormState = 'idle' | 'submitting' | 'success' | 'error';
@@ -194,7 +194,7 @@ export default function ContactPage() {
               In case of any questions, contact us by phone
             </p>
             <div className="flex flex-col gap-2 w-fit">
-              <a href="tel:+9102027127044" className="text-sm font-semibold text-slate-900 underline underline-offset-[6px] decoration-slate-300 hover:decoration-slate-900 transition-colors">
+              <a href="tel:+912027127044" className="text-sm font-semibold text-slate-900 underline underline-offset-[6px] decoration-slate-300 hover:decoration-slate-900 transition-colors">
                 (020) 27127044/45
               </a>
               <a href="tel:+918530198128" className="text-sm font-semibold text-slate-900 underline underline-offset-[6px] decoration-slate-300 hover:decoration-slate-900 transition-colors">
@@ -207,7 +207,7 @@ export default function ContactPage() {
           <div className="flex flex-col pr-4">
             <h3 className="text-xl font-medium mb-3 text-slate-900 tracking-tight">Socials</h3>
             <p className="text-[0.9rem] text-slate-500 font-medium leading-relaxed mb-6">
-              Here we lead an active social life, sign up
+              Follow Manas Microsystems for product and company updates.
             </p>
             <div className="flex gap-3">
               <a href="https://www.facebook.com/manasmicrosystems" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-slate-900 text-white flex items-center justify-center hover:bg-[#0055FF] hover:-translate-y-1 transition-all shadow-md">

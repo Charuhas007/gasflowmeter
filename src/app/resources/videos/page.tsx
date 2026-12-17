@@ -37,7 +37,7 @@ export default function VideosPage() {
               RESOURCES / VIDEO LIBRARY
             </div>
             <h1 className="text-6xl md:text-[5.5rem] font-black text-white leading-[0.95] tracking-tighter mb-12">
-              Explore & <span className="inline-block relative">Learn<svg className="absolute -bottom-3 left-0 w-full text-[#00D4FF]" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0,10 Q50,20 100,10" stroke="currentColor" strokeWidth="4" fill="none"/></svg></span><br/>
+              Explore & <span className="inline-block relative">Learn<svg className="absolute -bottom-3 left-0 w-full text-[#00D4FF]" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0,10 Q50,20 100,10" stroke="currentColor" strokeWidth="4" fill="none"/></svg></span>{' '}<br/>
               The Science
             </h1>
             

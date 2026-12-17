@@ -11,7 +11,10 @@ import {
 } from 'lucide-react';
 import Link from 'next/link';
 
+import { withProductSeo } from '@/content/seo';
+
 export const metadata: Metadata = {
+  alternates: { canonical: "/products/insertion-type-thermal-mass-flow-meter" },
   title: "Insertion Type Thermal Mass Flow Meter | Manas",
   description: "High-precision insertion type thermal mass flow meters for large pipes and ducts. Features hot-tap installation, direct mass measurement, and zero moving parts.",
   keywords: "Insertion Type Thermal Mass Flow Meter, Thermal Dispersion Principle, Hot-Tap Flow Meter, Large Pipe Gas Flow Measurement, Compressed Air Auditing, HVAC Flow Meter",
@@ -66,7 +69,7 @@ export default function InsertionThermalMassFlowMeterPage() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] text-slate-900 selection:bg-indigo-100 font-sans overflow-x-hidden">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(withProductSeo(jsonLd, '/products/insertion-thermal-mass-flow-meter', 'Insertion Thermal Mass Flow Meter', '/products/insertion-thermal-mass-flow-meter.webp')) }} />
 
       {/* Hero Banner Image */}
       <section 
@@ -85,7 +88,7 @@ export default function InsertionThermalMassFlowMeterPage() {
             <Settings className="w-4 h-4" /> Heavy Industry Solution
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-thin text-white tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.5)]">
-            Insertion Thermal<br/>Mass Flow Meter
+            Insertion Thermal{' '}<br/>Mass Flow Meter
           </h1>
           <p className="text-cyan-400 font-light mt-4 text-lg tracking-widest uppercase drop-shadow-md">Large Pipes • Hot-Tap Ready • Direct Mass</p>
         </div>

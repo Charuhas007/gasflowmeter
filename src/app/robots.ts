@@ -6,49 +6,43 @@ import type { MetadataRoute } from 'next';
  * Policy:
  *  - Allow all legitimate crawlers on all public pages
  *  - Block Next.js internals and any admin/private paths
- *  - Block AI training scrapers that respect robots.txt
+ *  - Allow AI search and assistant crawlers; block bulk dataset crawlers
  *  - Reference the sitemap for discovery
  */
 export default function robots(): MetadataRoute.Robots {
+  const disallow = [
+    '/_next/',          // Next.js build assets
+    '/api/',            // Internal API routes
+    '/portallogin/',    // Private portal
+    '/portallogin',
+    '/admin/',          // Legacy admin
+    '/admin',
+    '/*.json$',         // JSON data files
+    '/404',             // Error pages
+    '/500',
+  ];
+
   return {
     rules: [
-      // ── Allow all well-behaved crawlers ──────────────────
+      // Search engines and AI assistants. A named group replaces the '*' group
+      // for that bot, so the private paths are repeated for each of them.
       {
-        userAgent: '*',
-        allow: '/',
-        disallow: [
-          '/_next/',          // Next.js build assets — not useful to crawlers
-          '/api/',            // Internal API routes
-          '/portallogin/',    // Private portal
-          '/portallogin',
-          '/admin/',          // Legacy admin
-          '/admin',
-          '/*.json$',         // JSON data files
-          '/404',             // Error pages
-          '/500',
+        userAgent: [
+          '*',
+          'GPTBot',
+          'ChatGPT-User',
+          'OAI-SearchBot',
+          'ClaudeBot',
+          'PerplexityBot',
+          'Google-Extended',
         ],
+        allow: '/',
+        disallow,
       },
 
-      // ── Block AI training scrapers ───────────────────────
-      // These bots respect robots.txt; scraping only, no SEO benefit.
+      // Bulk dataset and legacy crawlers stay blocked.
       {
-        userAgent: 'GPTBot',
-        disallow: '/',
-      },
-      {
-        userAgent: 'ChatGPT-User',
-        disallow: '/',
-      },
-      {
-        userAgent: 'CCBot',
-        disallow: '/',
-      },
-      {
-        userAgent: 'anthropic-ai',
-        disallow: '/',
-      },
-      {
-        userAgent: 'Claude-Web',
+        userAgent: ['CCBot', 'anthropic-ai', 'Claude-Web'],
         disallow: '/',
       },
     ],

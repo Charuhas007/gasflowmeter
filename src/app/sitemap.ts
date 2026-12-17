@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // ── Homepage ─────────────────────────────────────────────
     {
       url: `${BASE_URL}/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'weekly',
       priority: 1.0,
     },
@@ -20,51 +20,107 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // ── Product pages ────────────────────────────────────────
     {
       url: `${BASE_URL}/products/thermal-mass-flow-meter`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/products/insertion-type-thermal-mass-flow-meter`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/products/air-flow-meter`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/products/steam-flow-meter`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/products/gas-flow-meter`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+
+    // ── Hubs, gas types and applications ─────────────────────
+    {
+      url: `${BASE_URL}/products`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/applications`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/gas-type/compressed-air-flow-meter`,
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.85,
     },
     {
-      url: `${BASE_URL}/products/insertion-thermal-mass-flow-meter`,
-      lastModified: new Date(),
+      url: `${BASE_URL}/gas-type/biogas-flow-meter`,
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.85,
+    },
+    {
+      url: `${BASE_URL}/gas-type/natural-gas-flow-meter`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${BASE_URL}/gas-type/oxygen-flow-meter`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/applications/compressed-air-audit`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.75,
+    },
+    {
+      url: `${BASE_URL}/applications/leak-detection`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.75,
+    },
+    {
+      url: `${BASE_URL}/applications/boiler-steam-monitoring`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.75,
+    },
+    {
+      url: `${BASE_URL}/applications/furnace-burner-control`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'monthly',
+      priority: 0.75,
     },
 
     // ── About pages ──────────────────────────────────────────
     {
       url: `${BASE_URL}/about/company-profile`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/about/certificates`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'yearly',
       priority: 0.7,
     },
@@ -72,13 +128,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // ── Resources ────────────────────────────────────────────
     {
       url: `${BASE_URL}/resources/downloads`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
       url: `${BASE_URL}/resources/videos`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'monthly',
       priority: 0.6,
     },
@@ -86,7 +142,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // ── Contact ──────────────────────────────────────────────
     {
       url: `${BASE_URL}/contact`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'yearly',
       priority: 0.7,
     },

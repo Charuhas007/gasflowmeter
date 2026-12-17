@@ -1,4 +1,12 @@
+import type { Metadata } from 'next';
+import { ORGANIZATION } from '@/content/seo';
 import React from 'react';
+
+export const metadata: Metadata = {
+  title: "About Manas Microsystems | Flow Meter Maker, Pune",
+  description: "Manas Microsystems Pvt. Ltd. has made flow meters in Pune since 1998. ISO 9001:2015 certified, with installations across 30+ countries.",
+  alternates: { canonical: "/about/company-profile" },
+};
 
 export default function CompanyProfile() {
   return (
@@ -92,14 +100,7 @@ export default function CompanyProfile() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "AboutPage",
-        "mainEntity": {
-          "@type": "Organization",
-          "name": "Manas Microsystems Pvt. Ltd.",
-          "foundingDate": "1998",
-          "description": "Manufacturer, supplier, and exporter of industrial flow meters including Thermal Mass Flow Meters and Compact Gas Flow Meters.",
-          "url": "https://gasflowmeter.net/",
-          "sameAs": ["https://gasflowmeter.net/thermal-dispersion-mass-flowmeter.html"]
-        }
+        "mainEntity": ORGANIZATION
       })}} />
 
       {/* Direct Answer (AEO Snippet) */}
@@ -107,7 +108,7 @@ export default function CompanyProfile() {
         <div className="container mx-auto px-4 max-w-4xl text-center">
           <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6">Who is Manas Microsystems?</h2>
           <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
-            Established in 1998, Manas Microsystems Pvt. Ltd. is an ISO 9001:2015 certified manufacturer, supplier, and exporter of advanced flow measurement solutions. With over 2,000 global installations, we specialize in high-precision <a href="/thermal-dispersion-mass-flowmeter.html" className="text-blue-600 hover:text-blue-700 underline decoration-2 underline-offset-4 transition-colors">Thermal Mass Flow Meters</a> and Compact Gas Flow Meters designed for absolute accuracy in closed conduits.
+            Established in 1998, Manas Microsystems Pvt. Ltd. is an ISO 9001:2015 certified manufacturer, supplier, and exporter of advanced flow measurement solutions. With over 2,000 global installations, we specialize in high-precision <a href="/products/thermal-mass-flow-meter" className="text-blue-600 hover:text-blue-700 underline decoration-2 underline-offset-4 transition-colors">Thermal Mass Flow Meters</a> and Compact Gas Flow Meters designed for absolute accuracy in closed conduits.
           </p>
         </div>
       </section>
@@ -239,7 +240,7 @@ export default function CompanyProfile() {
               {/* Top Text Block */}
               <div className="mb-16 lg:mb-0 lg:-mt-2">
                 <p className="text-[1.65rem] leading-[1.6] text-slate-600 font-normal">
-                  In the global market, Manas Microsystems has carved a niche in Orifice-based and Electromagnetic Flow Meters. Our competitive edge lies in maintaining strict NIST-traceable quality controls, timely delivery, and competitive pricing.
+                  In the global market, Manas Microsystems makes Thermal Mass, Orifice-based and Electromagnetic Flow Meters. Our competitive edge lies in maintaining strict quality controls, timely delivery, and competitive pricing.
                 </p>
               </div>
 
@@ -266,21 +267,8 @@ export default function CompanyProfile() {
                 {/* Sub-Right: Small Text & Stats */}
                 <div className="w-full md:w-1/2 flex flex-col justify-between h-full pt-2">
                   <p className="text-slate-500 text-[1.05rem] leading-relaxed mb-8">
-                    Our engineering excellence ensures that every unit delivers long-term stability and captures the exact <span className="text-slate-800 font-medium">Linguistic Fingerprints</span> of flow dynamics.
+                    Our engineering excellence ensures that every unit delivers long-term stability and is checked for repeatable flow measurement before it leaves our works.
                   </p>
-                  
-                  <div className="w-full h-px bg-slate-200/80 mb-10"></div>
-                  
-                  <div className="flex justify-between items-end gap-2 w-full pr-4">
-                    <div className="flex flex-col items-center w-1/2">
-                      <span className="text-5xl md:text-[4rem] font-normal text-slate-900 mb-3 tracking-tighter">98%</span>
-                      <span className="px-5 py-2 bg-white rounded-full text-slate-800 text-sm font-bold shadow-sm border border-slate-100 whitespace-nowrap">Quality Control</span>
-                    </div>
-                    <div className="flex flex-col items-center w-1/2">
-                      <span className="text-5xl md:text-[4rem] font-normal text-slate-900 mb-3 tracking-tighter">100%</span>
-                      <span className="px-5 py-2 bg-white rounded-full text-slate-800 text-sm font-bold shadow-sm border border-slate-100 whitespace-nowrap">Global Delivery</span>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -441,10 +429,10 @@ export default function CompanyProfile() {
         </div>
       </section>
 
-      {/* Engineering Documentation (E-E-A-T Signal) */}
+      {/* Engineering documentation */}
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4 max-w-5xl text-center">
-          <div className="inline-block px-3 py-1 bg-slate-100 text-slate-600 font-semibold rounded-full text-sm mb-4">E-E-A-T Signal</div>
+          <div className="inline-block px-3 py-1 bg-slate-100 text-slate-600 font-semibold rounded-full text-sm mb-4">Quality and calibration</div>
           <h2 className="text-3xl font-bold text-slate-900 mb-12">Engineering Documentation & Quality</h2>
           
           <div className="grid md:grid-cols-3 gap-8">
